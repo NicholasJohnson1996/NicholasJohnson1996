@@ -1,16 +1,16 @@
-## Hi there 👋
+# Sup, I'm NicholasJohnson1996
 
-<!--
-**NicholasJohnson1996/NicholasJohnson1996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · JavaScript & Node.js
 
-Here are some ideas to get you started:
+> Hi all — Frontend developer • SQL & PostgreSQL • native Russian, fluent Thai • violin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 📚 Learning Rust and Zig
+- 🧪 Exploring distributed systems
+
+### Off the clock
+
+- ⚡ My first program was a calculator in BASIC.
+
+_Have a good one!_
